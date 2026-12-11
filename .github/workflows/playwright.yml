@@ -27,8 +27,8 @@ jobs:
       - name: Install Playwright Chromium
         run: npx playwright install chromium
 
-      - name: Verify Environment Secrets
-        shell: pwsh
+           - name: Verify Environment Secrets
+        shell: powershell
         run: |
           if ([string]::IsNullOrWhiteSpace($env:APP_URL)) {
             throw "APP_URL is missing"
